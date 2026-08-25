@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZHDX eFootball</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#home" class="brand">ZHD<span>X</span><small>eFOOTBALL</small></a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="nav">
+    <a href="#home">HOME</a>
+    <a href="#tournaments">TOURNAMENTS</a>
+    <a href="#rankings">RANKINGS</a>
+    <a href="#players">PLAYERS</a>
+    <a href="#news">NEWS</a>
+    <a href="#about">ABOUT US</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <button class="login-btn" id="loginBtn">♙ LOGIN</button>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="hero-glow"></div>
+
+  <!-- IMAGE 1 = img/img1.png -->
+
+
+  <!-- IMAGE 2 = img/img2.png -->
+  
+
+  <div class="hero-content">
+    <div class="hero-title">ZHD<span>X</span></div>
+    <div class="hero-subtitle">eFOOTBALL</div>
+    <h1>PLAY. COMPETE. CONQUER.</h1>
+    <p>Join the ultimate eFootball community. Compete in tournaments, show your skills and become a champion.</p>
+
+    <div class="hero-buttons">
+      <button class="btn primary" id="heroRegister">⚽ JOIN TOURNAMENT</button>
+      <a class="btn secondary" href="#highlights">▶ WATCH HIGHLIGHTS</a>
+    </div>
+
+    <div class="socials">f &nbsp; ▶ &nbsp; ♪ &nbsp; ◎ &nbsp; ◈</div>
+  </div>
+</section>
+
+<section class="container">
+
+<h2 class="section-title">WHY CHOOSE <span>ZHDX</span>?</h2>
+
+<div class="features">
+  <div class="card feature"><div class="icon">🎮</div><h3>DAILY TOURNAMENTS</h3><p>Play and win exciting daily tournaments.</p></div>
+  <div class="card feature"><div class="icon">🏆</div><h3>WEEKLY CHAMPIONSHIPS</h3><p>Compete in weekly events and win rewards.</p></div>
+  <div class="card feature"><div class="icon">📺</div><h3>LIVE STREAMS</h3><p>Watch live matches and top players in action.</p></div>
+  <div class="card feature"><div class="icon">👥</div><h3>GAMING COMMUNITY</h3><p>Join a massive community of eFootball players.</p></div>
+  <div class="card feature"><div class="icon">💰</div><h3>PRIZE POOL</h3><p>Huge prize pools and exciting rewards.</p></div>
+</div>
+
+<div class="two-col" id="tournaments">
+
+<section class="panel">
+  <h2 class="panel-title">UPCOMING TOURNAMENT</h2>
+  <div class="tournament-card">
+    <div class="cup">🏆</div>
+    <h2>ZHDX CHAMPIONS CUP 2026</h2>
+
+    <div class="tournament-meta">
+      <div><small>DATE</small><b>15 SEP 2026</b></div>
+      <div><small>PLAYERS</small><b id="playerCount">0/128</b></div>
+      <div><small>PRIZE POOL</small><b>50,000 BDT</b></div>
+    </div>
+
+    <div class="starts">STARTS IN</div>
+    <div class="countdown">
+      <div><b id="days">00</b><small>DAYS</small></div>
+      <div><b id="hours">00</b><small>HRS</small></div>
+      <div><b id="minutes">00</b><small>MINS</small></div>
+      <div><b id="seconds">00</b><small>SECS</small></div>
+    </div>
+
+    <button class="full-btn" id="registerBtn">REGISTER NOW →</button>
+  </div>
+</section>
+
+<section class="panel" id="rankings">
+  <div class="panel-head">
+    <h2 class="panel-title">LEADERBOARD</h2>
+    <button class="text-btn" id="viewPlayers">VIEW ALL</button>
+  </div>
+
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>RANK</th><th>PLAYER</th><th>WINS</th><th>POINTS</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="gold">#1</td><td>ZHDX LEGEND <em>LEGEND</em></td><td>250</td><td>4850</td></tr>
+      <tr><td class="silver">#2</td><td>ZHDX KING <em>MASTER</em></td><td>220</td><td>4520</td></tr>
+      <tr><td>#3</td><td>ZHDX BEAST <em>PRO</em></td><td>200</td><td>4100</td></tr>
+      <tr><td>#4</td><td>ZHDX DEVIL</td><td>180</td><td>3900</td></tr>
+      <tr><td>#5</td><td>ZHDX THUNDER</td><td>160</td><td>3600</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+</div>
+
+<section id="players">
+  <div class="section-head">
+    <h2 class="section-title">TOP <span>PLAYERS</span></h2>
+  </div>
+
+  <div class="player-grid">
+    <div class="player-card"><div class="avatar">ZL</div><h3>ZHDX LEGEND</h3><p>4850 points · 250 wins</p><span>LEGEND</span></div>
+    <div class="player-card"><div class="avatar">ZK</div><h3>ZHDX KING</h3><p>4520 points · 220 wins</p><span>MASTER</span></div>
+    <div class="player-card"><div class="avatar">ZB</div><h3>ZHDX BEAST</h3><p>4100 points · 200 wins</p><span>PRO</span></div>
+    <div class="player-card"><div class="avatar">ZD</div><h3>ZHDX DEVIL</h3><p>3900 points · 180 wins</p><span>PRO</span></div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="section-head">
+    <h2 class="section-title">LATEST <span>HIGHLIGHTS</span></h2>
+  </div>
+
+  <div class="media-grid">
+    <button class="media-card" data-name="Epic Comeback">
+      <div class="media-art art1"><span>▶</span></div><b>EPIC COMEBACK!</b><small>08:45</small>
+    </button>
+    <button class="media-card" data-name="Insane Long Shot">
+      <div class="media-art art2"><span>▶</span></div><b>INSANE LONG SHOT!</b><small>06:23</small>
+    </button>
+    <button class="media-card" data-name="Top 10 Goals">
+      <div class="media-art art3"><span>▶</span></div><b>TOP 10 GOALS</b><small>07:12</small>
+    </button>
+    <button class="media-card" data-name="Tournament Final">
+      <div class="media-art art4"><span>▶</span></div><b>TOURNAMENT FINAL</b><small>09:15</small>
+    </button>
+  </div>
+</section>
+
+<section id="news">
+  <div class="section-head">
+    <h2 class="section-title">LATEST <span>NEWS</span></h2>
+  </div>
+
+  <div class="news-grid">
+    <article class="news-card"><div class="news-img news1"></div><div class="news-body"><small>10 MAY 2026</small><h3>ZHDX Announces Champions Cup 2026</h3><button class="read-btn">READ MORE →</button></div></article>
+    <article class="news-card"><div class="news-img news2"></div><div class="news-body"><small>08 MAY 2026</small><h3>Huge Prize Pool For Upcoming Events</h3><button class="read-btn">READ MORE →</button></div></article>
+    <article class="news-card"><div class="news-img news3"></div><div class="news-body"><small>05 MAY 2026</small><h3>New Season Ranked Mode Is Here!</h3><button class="read-btn">READ MORE →</button></div></article>
+    <article class="news-card"><div class="news-img news4"></div><div class="news-body"><small>02 MAY 2026</small><h3>ZHDX Official Merchandise Out Now!</h3><button class="read-btn">READ MORE →</button></div></article>
+  </div>
+</section>
+
+<section class="about panel" id="about">
+  <h2>ABOUT <span>ZHDX</span></h2>
+  <p>ZHDX is an eFootball tournament community platform. Players can compete in tournaments, check rankings, watch highlights and follow the latest news.</p>
+</section>
+
+</section>
+</main>
+
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">ZHD<span>X</span><small>eFOOTBALL</small></div>
+      <p>Play. Compete. Conquer.<br>© 2026 ZHDX eFootball.<br>All Rights Reserved.</p>
+    </div>
+
+    <div><h3>QUICK LINKS</h3><a href="#tournaments">Tournaments</a><a href="#rankings">Rankings</a><a href="#players">Players</a><a href="#news">News</a></div>
+
+    <div><h3>SUPPORT</h3><a href="#contact">Contact Us</a><a href="#">FAQ</a><a href="#">Terms & Conditions</a><a href="#">Privacy Policy</a></div>
+
+    <div><h3>CONTACT US</h3><a href="mailto:admin@zhdx.com">✉ Admin : Jahid hasan</a><a href="tel:+8801234567890">☎ +880 1884995849</a><a href="#">📍 Laxmipur, Bangladesh</a></div>
+  </div>
+</footer>
+
+<div class="modal" id="authModal">
+  <div class="modal-box">
+    <button class="close">×</button>
+    <h2 id="authTitle">LOGIN</h2>
+    <p id="authText">Welcome back to ZHDX.</p>
+    <form id="authForm">
+      <input id="username" placeholder="Username" style="display:none">
+      <input id="email" type="email" placeholder="Email" required>
+      <input id="password" type="password" placeholder="Password" required>
+      <button class="full-btn">CONTINUE</button>
+    </form>
+    <button class="switch-auth" id="switchAuth">Create an account</button>
+  </div>
+</div>
+
+<div class="modal" id="registerModal">
+  <div class="modal-box">
+    <button class="close">×</button>
+    <h2>TOURNAMENT REGISTRATION</h2>
+    <p>Register for ZHDX Champions Cup 2026.</p>
+    <form id="registerForm">
+      <input id="regName" placeholder="Player name" required>
+      <input id="regUid" placeholder="eFootball User ID" required>
+      <select id="platform" required>
+        <option value="">Select platform</option>
+        <option>Mobile</option>
+        <option>PC</option>
+        <option>PlayStation</option>
+        <option>Xbox</option>
+      </select>
+      <button class="full-btn">SUBMIT REGISTRATION</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
